@@ -1,0 +1,17 @@
+# Compiled Java class files
+*.class
+
+# Log files
+*.log
+
+# IDE files
+.idea/
+*.iml
+*.iws
+
+# Temporary files
+*.tmp
+
+# Downloaded files and state
+download_*
+*.state 
